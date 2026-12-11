@@ -17,6 +17,7 @@
     nav{display:flex;gap:24px;align-items:center;font-size:14px}nav a{color:#e8f2f8}nav a:hover{color:#5ee1e6}
     .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--cyan);color:#062b40;padding:12px 19px;border-radius:8px;font-weight:700;border:0}
     .hero{background:radial-gradient(circle at 85% 20%,#247ca7 0,transparent 28%),linear-gradient(120deg,#102a43,#164e72 65%,#1769aa);color:white;padding:88px 0 82px;overflow:hidden}
+    .hero-banner{padding:0;background:#102a43;overflow:hidden}.hero-banner img{display:block;width:100%;height:auto;max-height:680px;object-fit:contain;margin:0 auto}
     .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center}
     .eyebrow{color:#6ee4e7;font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
     h1{font-size:clamp(38px,5vw,58px);line-height:1.1;margin:16px 0 20px;letter-spacing:-1.5px}
@@ -47,22 +48,9 @@
   </div>
 </header>
 <main>
-  <section class="hero" id="home">
-    <div class="container hero-grid">
-      <div>
-        <div class="eyebrow">Reliable support for your business</div>
-        <h1>Accounting & Digital Services, Made Simple.</h1>
-        <p>Practical support for GST and income-tax related work, accounting documentation, Excel, data entry and professional website solutions.</p>
-        <a class="btn" href="#contact">Get in Touch</a>
-        <a class="secondary" href="#services">Explore Services</a>
-      </div>
-      <div class="hero-card">
-        <h3>How we can help</h3>
-        <div class="metric"><div class="metric-icon">📊</div><div><b>Accounting & Excel</b><span>Organised records and spreadsheet support</span></div></div>
-        <div class="metric"><div class="metric-icon">🧾</div><div><b>GST & Income Tax Assistance</b><span>Documentation and filing support</span></div></div>
-        <div class="metric"><div class="metric-icon">💻</div><div><b>Digital Solutions</b><span>Data entry and website services</span></div></div>
-      </div>
-    </div>
+  <section class="hero-banner" id="home" aria-label="RK Digital Solutions banner">
+    <img src="assets/RK%20Digital%20Solutions%20Business%20Services%20Banner.png"
+         alt="RK Digital Solutions banner featuring Rajat Kumar Mitra and accounting, GST, income tax, Excel, data entry and website services">
   </section>
   <section class="services" id="services">
     <div class="container">
